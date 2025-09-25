@@ -1,0 +1,152 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giggles the Clown</title>
+  <style>
+    /* Reset */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      background:#000;
+      color:#e6e6e6;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:40px;
+      line-height:1.4;
+    }.container{
+  max-width:1100px;
+  margin:0 auto;
+}
+
+h1{
+  font-size:48px;
+  font-weight:300;
+  color:#fff;
+  margin-bottom:28px;
+  letter-spacing:1px;
+}
+
+.product{
+  display:flex;
+  gap:40px;
+  align-items:flex-start;
+  border-bottom:1px solid rgba(255,255,255,0.04);
+  padding-bottom:30px;
+}
+
+.thumb{
+  width:360px;
+  height:520px;
+  background:#111;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  flex-shrink:0;
+  box-shadow:0 0 0 1px rgba(255,255,255,0.02) inset;
+}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+
+.details{
+  flex:1;
+  padding-top:20px;
+}
+
+.description{
+  color:#ddd;
+  max-width:520px;
+  font-size:16px;
+  margin-bottom:18px;
+}
+
+.rating{color:#bbb;margin-bottom:18px}
+.price{color:#c62828;font-weight:600;margin-bottom:28px}
+
+/* Add to cart area */
+.cart-wrap{
+  margin-top:26px;
+  margin-bottom:28px;
+}
+.buy-btn{
+  display:block;
+  width:100%;
+  max-width:100%;
+  padding:14px 20px;
+  border-radius:8px;
+  border:2px solid rgba(255,255,255,0.35);
+  background:transparent;
+  color:#fff;
+  text-align:center;
+  font-size:18px;
+  text-decoration:none;
+  cursor:pointer;
+  transition:background .15s, color .15s;
+}
+.buy-btn:hover{background:rgba(255,255,255,0.03)}
+
+/* Disclaimer */
+.disclaimer{
+  color:#bfbfbf;
+  margin-top:36px;
+  font-size:14px;
+  border-top:1px solid rgba(255,255,255,0.04);
+  padding-top:20px;
+}
+.disclaimer ul{margin-top:10px;margin-left:18px}
+.disclaimer li{margin-bottom:8px}
+
+/* Responsive */
+@media (max-width:880px){
+  .product{flex-direction:column;align-items:center}
+  .thumb{width:320px;height:460px}
+  h1{font-size:36px;text-align:center}
+  .details{padding-top:10px}
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Giggles the Clown</h1>
+    <div class="product">
+      <div class="thumb">
+        <img src="https://i.ibb.co/hFSCWJ79/mhfig.jpg" alt="Giggles the Clown">
+      </div>
+      <div class="details">
+        <p class="description">Giggles will make you laugh until it hurts. He will make you curl back your li<br>and expose your teeth in joy</p>
+        <p class="rating">R.★★★★★</p>
+        <p class="price">1,300$</p><div class="cart-wrap">
+      <!-- The button will try to navigate to the content:// URL you provided. Many browsers restrict content:// navigation for security — see note below. -->
+      <a class="buy-btn" id="addToCart">Add to cart</a>
+    </div>
+
+  </div>
+</div>
+
+<div class="disclaimer">
+  <p style="margin-bottom:8px">.Disclaimer</p>
+  <ul>
+    <li>We are not responsible for errors in receiving the shot, any problems, or damage to household or personal property.</li>
+    <li>The person paying is responsible.</li>
+  </ul>
+</div>
+
+  </div>  <script>
+    // The exact URL you gave. Keep it unchanged per your request.
+    const targetUrl = 'content://ru.zdevs.zarchiver.external/storage/emulated/0/h.o.d/Cod(Copy).html';
+
+    document.getElementById('addToCart').addEventListener('click', function(e){
+      // Attempt to navigate to the content:// URL
+      try{
+        window.location.href = targetUrl;
+      }catch(err){
+        // As a fallback, open in a new tab (may also be blocked).
+        window.open(targetUrl, '_blank');
+      }
+    });
+  </script></body>
+</html>
